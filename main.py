@@ -16,4 +16,4 @@ debt_text = sheet["B3"].value
 debt = float(debt_text)
 
 result = monthly_cash_flow(rent, expenses, debt)
-print(result)
+print(f"Monthly Cash Flow: ${result:,.2f}")
